@@ -1,0 +1,253 @@
+.app {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+/* ---------- Sidebar ---------- */
+
+.sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  background: #18181b;
+  color: #e4e4e7;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #27272a;
+}
+
+.sidebar-header {
+  padding: 18px 16px;
+  border-bottom: 1px solid #27272a;
+}
+
+.sidebar-title {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #a1a1aa;
+}
+
+.sidebar-status {
+  padding: 12px 16px;
+  font-size: 13px;
+  color: #a1a1aa;
+}
+
+.sidebar-status-error {
+  color: #f87171;
+}
+
+.sidebar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px;
+  overflow-y: auto;
+}
+
+.sidebar-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.sidebar-item:hover {
+  background: #27272a;
+}
+
+.sidebar-item-active {
+  background: #3f3f46;
+}
+
+.sidebar-item-name {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.sidebar-item-desc {
+  font-size: 12px;
+  color: #a1a1aa;
+  line-height: 1.4;
+}
+
+/* ---------- Main panel ---------- */
+
+.main-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #fafafa;
+  min-width: 0;
+}
+
+.main-empty {
+  margin: auto;
+  color: #71717a;
+  font-size: 14px;
+}
+
+/* ---------- Chat window ---------- */
+
+.chat-window {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.chat-header {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 16px 24px;
+  border-bottom: 1px solid #e4e4e7;
+  background: #fff;
+}
+
+.chat-header-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #18181b;
+}
+
+.chat-header-behavior {
+  font-size: 11px;
+  color: #a1a1aa;
+  font-family: ui-monospace, SFMono-Regular, monospace;
+  background: #f4f4f5;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.chat-empty {
+  margin: auto;
+  color: #a1a1aa;
+  font-size: 14px;
+}
+
+.chat-bubble {
+  max-width: 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.chat-bubble-user {
+  align-self: flex-end;
+  align-items: flex-end;
+}
+
+.chat-bubble-assistant {
+  align-self: flex-start;
+  align-items: flex-start;
+}
+
+.chat-bubble-content {
+  padding: 10px 14px;
+  border-radius: 14px;
+  font-size: 14px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.chat-bubble-user .chat-bubble-content {
+  background: #18181b;
+  color: #fafafa;
+  border-bottom-right-radius: 4px;
+}
+
+.chat-bubble-assistant .chat-bubble-content {
+  background: #fff;
+  color: #18181b;
+  border: 1px solid #e4e4e7;
+  border-bottom-left-radius: 4px;
+}
+
+.chat-thinking {
+  color: #a1a1aa;
+  font-style: italic;
+}
+
+.chat-route-badge {
+  font-size: 11px;
+  color: #71717a;
+  font-family: ui-monospace, SFMono-Regular, monospace;
+  padding-left: 2px;
+}
+
+.chat-error {
+  align-self: center;
+  color: #dc2626;
+  font-size: 13px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+/* ---------- Input ---------- */
+
+.chat-input-row {
+  display: flex;
+  gap: 10px;
+  padding: 16px 24px;
+  border-top: 1px solid #e4e4e7;
+  background: #fff;
+}
+
+.chat-input {
+  flex: 1;
+  resize: none;
+  border: 1px solid #d4d4d8;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-family: inherit;
+  line-height: 1.4;
+  max-height: 140px;
+}
+
+.chat-input:focus {
+  outline: 2px solid #18181b;
+  outline-offset: 1px;
+}
+
+.chat-send {
+  border: none;
+  background: #18181b;
+  color: #fafafa;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 0 20px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.chat-send:disabled {
+  background: #d4d4d8;
+  cursor: not-allowed;
+}
+
+.chat-send:not(:disabled):hover {
+  background: #27272a;
+}
